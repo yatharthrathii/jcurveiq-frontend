@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Project 1",
+    "tag": "Tag 1",
+    "summary": "The project shows improvement in overall efficiency, with moderate declines in certain operational indicators. Key observations include stable growth in output, improved conversion cycle, and strong productivity metrics.",
+    "highlights": [
+      "Output per employee increased steadily.",
+      "Conversion cycle improved from 25 to 18 days.",
+      "Customer retention rose by 12%.",
+      "Minor delays in delivery timelines.",
+      "Efficiency per resource is trending upward."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Project 2",
+    "tag": "Tag 2",
+    "summary": "Steady progress in customer satisfaction and delivery timelines.",
+    "highlights": [
+      "Customer satisfaction rose 8%.",
+      "Reduced delivery cycle time.",
+      "Improved communication efficiency."
+    ]
+  }
+]

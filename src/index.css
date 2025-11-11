@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Messina Sans";
+  src: url("/fonts/MessinaSans-Regular.woff2") format("woff2"),
+       url("/fonts/MessinaSans-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Messina Sans";
+  src: url("/fonts/MessinaSans-SemiBold.woff2") format("woff2"),
+       url("/fonts/MessinaSans-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Messina Sans", sans-serif;
+    background-color: #fafbfc;
+    color: #212121;
+  }
+
+  h1, h2, h3 {
+    letter-spacing: -0.01em;
+  }
+}
+
+:root {
+  --bg-1: #ffffff;
+  --bg-2: #fafbfc;
+  --bg-3: #f8fafc;
+  --bg-4: #f3f5f7;
+  --border: #ebedef;
+  --primary-text: #212121;
+  --secondary-text: #424242;
+  --helper-text: #757575;
+  --icon: #616161;
+  --accent-400: #5073ff;
+  --accent-100: #768eff;
+  --accent-25: #e9ecff;
+  --tag1: #a1afff;
+  --tag2: #9082e6;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; 
+}
+.hide-scrollbar {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
